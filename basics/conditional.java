@@ -20,7 +20,7 @@ public class conditional {
             case 33,35 -> attack = "Wave of Thunder";
             case 50 -> attack =  "Eternal Thunder Storm";
             default -> attack = "Shocky Winds";
-        }
+        };
         System.out.println(attack);
     }
 }
