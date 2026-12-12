@@ -22,5 +22,15 @@ public class loops{
         }
         while(k<5);
 
+        // label 
+        outer: for(int i1 =0; i1<3;i1++){
+            for(int j1=0; j1<3;j1++){
+                for (int k1=0; k1<3; k1++){
+                    System.out.println("The value is " + k1);
+                    if (k==1) break outer; // breaks all the loops here
+                }
+            }
+        }
+
     }
 }
