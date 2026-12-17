@@ -18,6 +18,6 @@ public class Urn {
     String station;
     int cups;
     void pour(int n){
-        cups -= n;
+        this.cups -= n;
     }
 }

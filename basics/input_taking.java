@@ -11,7 +11,7 @@ public class input_taking {
 
         Scanner counter = new Scanner("1\n2\n3\n4\n5");
         while (counter.hasNextLine()){
-            String line = counter.nextLine().strip(); // nextLine I think also use lazy evaluation
+            String line = counter.nextLine().strip(); // nextLine uses short circuit evaluation
             System.out.println(line);
         }
 
